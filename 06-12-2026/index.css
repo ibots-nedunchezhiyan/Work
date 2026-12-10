@@ -1,0 +1,13 @@
+p{
+    color:purple;
+}
+h1{
+    color:chartreuse;
+    background-color: black;
+}
+div{
+    width: 100px;
+    height: 100px;
+    padding: 30px;
+    background-color: yellow;
+}
